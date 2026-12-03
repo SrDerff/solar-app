@@ -1,0 +1,41 @@
+LISTADO OFICIAL DE LAS 30 HISTORIAS DE USUARIO IMPLEMENTADAS
+
+MÓDULO 1: VISTA DE INICIO Y PANEL PRINCIPAL
+1. HU-001: Ver nivel térmico vigente y acción recomendada en una sola vista (Gauge circular con código de color dinámico).
+2. HU-004: Indicación breve de hidratación cuando corresponda (Toasts y botón de confirmación).
+3. HU-005: Recomendación de buscar sombra o un lugar más fresco.
+4. HU-006: Indicación de moderar el ritmo ante exposición creciente.
+5. HU-007: Saber cuándo hacer una pausa o detenerse con botones explícitos ("Confirmar Pausa").
+6. HU-008: Consultar temperatura y humedad como información secundaria (Grid ambiental en Inicio).
+7. HU-009: Acceso a mediciones usadas por Solar (Frecuencia cardíaca y temperatura corporal).
+8. HU-010: Ver cuánto tiempo lleva activo el monitoreo (Cronómetro de sesión en el Header).
+9. HU-016: Comprensión rápida de nivel, urgencia y acción de un vistazo (Diseño minimalista).
+
+MÓDULO 2: SISTEMA DE HISTORIAL Y REGISTRO DE ALERTAS
+10. HU-011: Revisar las alertas aparecidas durante los trayectos (Tab Historial con inyección dinámica de DOM).
+11. HU-012: Abrir una alerta anterior para conocer su nivel y recomendación (Listas con timestamp y estado de riesgo).
+12. HU-029: Encontrar sesiones anteriores para revisión retrospectiva en el Tab Historial.
+13. HU-030: Ver niveles y picos de exposición (Identificación de "Riesgo Crítico" en listados).
+14. HU-043: Revisar advertencias registradas en una jornada laboral o de campo.
+
+MÓDULO 3: ESTADO DE CONEXIÓN Y WEARABLE / SENSORES
+15. HU-013: Conocer cuando el wearable deja de comunicarse (Botón de desconexión apaga indicador en línea).
+16. HU-014: Saber si el nivel se basa en mediciones recientes (UI advierte "Estado no disponible" al desconectar).
+17. HU-041: Consultar el tiempo acumulado de la jornada con información sobre interrupciones (Sensores marcan "--").
+
+MÓDULO 4: CONTROLES DE ACTIVIDAD DEPORTIVA Y DE CAMPO
+18. HU-017: Iniciar registro de exposición al comenzar una actividad (Botón "Iniciar Entrenamiento" en Sidebar).
+19. HU-018: Mantener visible el estado térmico actualizado mientras se entrena (Motor JS y modales pop-up).
+20. HU-021: Evaluación cruzada de condiciones ambientales y mediciones del wearable (updateMetrics).
+21. HU-022: Consultar frecuencia cardíaca después de entrenar (Tab Salud con barras estáticas).
+22. HU-023: Revisar tendencia de temperatura corporal aproximada al finalizar con descargo de responsabilidad.
+23. HU-024: Sugerencia de bajar intensidad al alcanzar el estado de Precaución.
+24. HU-025: Indicación breve de hidratación mediante notificaciones emergentes.
+25. HU-028: Terminar el seguimiento al acabar la actividad (Limpia el setInterval y congela el registro).
+26. HU-033: Iniciar seguimiento y conocer tiempo de exposición en labores físicas al aire libre.
+27. HU-034: Conocer el nivel de exposición con avisos automáticos (Toasts con animaciones CSS).
+28. HU-037: Recomendación de hidratación adaptada a jornada exigente (Pausas combinadas).
+
+MÓDULO 5: CONFIGURACIÓN DE PERFIL, SEGURIDAD Y ESCALAMIENTO
+29. HU-045: Configurar un contacto de confianza o supervisor para recibir avisos de ayuda (Formulario UI).
+30. HU-046: Dar o retirar permiso para informar a terceros mediante componente Toggle Switch (CSS puro).
