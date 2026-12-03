@@ -133,6 +133,11 @@ navigation?.querySelectorAll('a').forEach((link) => {
 
 const sections = [...document.querySelectorAll('main section[id]')];
 const navLinks = [...document.querySelectorAll('.nav-link')];
+const siteHeader = document.querySelector('[data-header]');
+
+const updateHeaderState = () => {
+  siteHeader?.classList.toggle('is-floating', window.scrollY > 64);
+};
 
 const updateActiveLink = () => {
   const current = sections.reduce((active, section) => {
@@ -144,7 +149,9 @@ const updateActiveLink = () => {
 };
 
 window.addEventListener('scroll', updateActiveLink, { passive: true });
+window.addEventListener('scroll', updateHeaderState, { passive: true });
 updateActiveLink();
+updateHeaderState();
 
 const revealItems = document.querySelectorAll('.reveal-on-scroll');
 
@@ -354,4 +361,106 @@ if ('IntersectionObserver' in window) {
   if (appSection) appSectionObserver.observe(appSection);
 } else {
   appSectionVisible = Boolean(appSection);
+}
+
+const contactForm = document.querySelector('#contact-form');
+const formStatus = document.querySelector('#form-status');
+
+const faqItems = [...document.querySelectorAll('.faq-item')];
+const faqClose = (item) => {
+  if (!item.open) return;
+  item.classList.add('is-closing');
+  window.setTimeout(() => {
+    item.open = false;
+    item.classList.remove('is-closing');
+  }, 360);
+};
+
+faqItems.forEach((item) => {
+  const summary = item.querySelector('summary');
+  summary?.addEventListener('click', (event) => {
+    event.preventDefault();
+    const willOpen = !item.open;
+    faqItems.forEach((other) => {
+      if (other !== item) faqClose(other);
+    });
+    if (willOpen) {
+      item.classList.remove('is-closing');
+      item.open = true;
+    } else {
+      faqClose(item);
+    }
+  });
+});
+
+contactForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (!formStatus) return;
+  formStatus.textContent = '¡Gracias! Recibimos tu mensaje y te contactaremos pronto.';
+  contactForm.reset();
+});
+
+const featureCarousel = document.querySelector('[data-feature-carousel]');
+const featureTrack = featureCarousel?.querySelector('.feature-carousel-track');
+const featureOriginalCards = featureTrack ? [...featureTrack.children] : [];
+
+if (featureCarousel && featureTrack && featureOriginalCards.length) {
+  const before = featureOriginalCards.map((card) => card.cloneNode(true));
+  const after = featureOriginalCards.map((card) => card.cloneNode(true));
+  featureTrack.prepend(...before);
+  featureTrack.append(...after);
+
+  let featureSetWidth = 0;
+  let featureOffset = 0;
+  let featureHasStarted = false;
+  let featureLastFrame = performance.now();
+  const featureSpeed = 42;
+
+  const measureFeatureSet = () => {
+    const first = featureTrack.children[0];
+    const setEnd = featureTrack.children[featureOriginalCards.length];
+    if (!first || !setEnd) return;
+    featureSetWidth = setEnd.offsetLeft - first.offsetLeft;
+    if (!featureHasStarted) {
+      const firstOriginal = featureTrack.children[featureOriginalCards.length];
+      featureOffset = featureCarousel.clientWidth / 2
+        - firstOriginal.offsetLeft
+        - firstOriginal.offsetWidth / 2;
+      featureHasStarted = true;
+    } else {
+      featureOffset = Math.max(-featureSetWidth, Math.min(0, featureOffset));
+    }
+  };
+
+  const renderFeatureMarquee = () => {
+    featureTrack.style.transform = `translate3d(${featureOffset}px, 0, 0)`;
+  };
+
+  const normalizeFeatureOffset = () => {
+    if (!featureSetWidth) return;
+    while (featureOffset <= -featureSetWidth) featureOffset += featureSetWidth;
+    while (featureOffset > 0) featureOffset -= featureSetWidth;
+  };
+
+  const animateFeatureMarquee = (now) => {
+    const elapsed = Math.min(now - featureLastFrame, 50) / 1000;
+    featureLastFrame = now;
+    if (!document.hidden) {
+      featureOffset -= featureSpeed * elapsed;
+      normalizeFeatureOffset();
+      renderFeatureMarquee();
+    }
+    window.requestAnimationFrame(animateFeatureMarquee);
+  };
+
+  window.addEventListener('resize', () => {
+    measureFeatureSet();
+    renderFeatureMarquee();
+  });
+
+  window.requestAnimationFrame(() => {
+    measureFeatureSet();
+    renderFeatureMarquee();
+    window.requestAnimationFrame(animateFeatureMarquee);
+  });
 }

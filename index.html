@@ -14,8 +14,67 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="solar-band.css" />
+    <link rel="stylesheet" href="styles.css?v=20261203-colors" />
+    <link rel="stylesheet" href="solar-band.css?v=20261203-colors" />
+    <style>
+      .faq-section,.contact-section,.site-footer{font-family:"DM Sans",sans-serif}
+      .faq-section{padding:150px 0 120px;background:#fffdf9}
+      .faq-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(48px,9vw,150px);align-items:start}
+      .faq-intro h2,.contact-copy h2{margin:0 0 22px;font-family:"Manrope",sans-serif;font-size:clamp(44px,5.5vw,76px);line-height:.96;letter-spacing:-.06em}
+      .faq-intro h2 em,.contact-copy h2 em{color:#ffc247;font-style:normal}
+      .faq-intro>p:last-child,.contact-copy>p:last-child{max-width:390px;color:#676b70;font-size:18px;line-height:1.5}
+      .faq-list{display:grid;gap:0;border-top:1px solid rgba(20,25,30,.14)}
+      .faq-item{border:0;border-bottom:1px solid rgba(20,25,30,.14);border-radius:0;background:transparent;box-shadow:none}
+      .faq-item summary{display:flex;align-items:center;justify-content:space-between;padding:25px 4px;color:#111416;font:700 19px/1.3 "DM Sans",sans-serif;cursor:pointer;list-style:none}
+      .faq-item summary::-webkit-details-marker{display:none}
+      .faq-item summary span{position:relative;width:18px;height:18px;flex:none}
+      .faq-item summary span:before,.faq-item summary span:after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:#111416;transform:translate(-50%,-50%)}
+      .faq-item summary span:after{transform:translate(-50%,-50%) rotate(90deg)}
+      .faq-item[open] summary span:after{transform:translate(-50%,-50%)}
+      .faq-item>p{margin:-2px 40px 25px 4px;color:#687078;font-size:15px;line-height:1.55}
+      .contact-section{padding:115px 0 140px;background:#fff8e9}
+      .contact-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,8vw,120px);padding:clamp(36px,6vw,82px);border:1px solid rgba(220,160,34,.22);border-radius:36px;background:#fffdf9;box-shadow:0 24px 60px rgba(116,78,20,.1)}
+      .contact-form{display:grid;gap:18px}.contact-form label{display:grid;gap:8px;color:#4d555d;font-size:13px}.contact-form input,.contact-form textarea{width:100%;border:1px solid rgba(20,25,30,.14);border-radius:12px;padding:14px 16px;background:#fff;color:#111416;font:15px/1.4 "DM Sans",sans-serif}.contact-form textarea{resize:vertical}.contact-form .button{justify-self:start;padding:14px 22px;border:0;border-radius:999px;background:#ffc247;cursor:pointer}.form-status{min-height:20px;margin:0;color:#597a42;font-size:14px}
+      .site-footer{padding:0;background:#171b20;color:#f8f4eb}.footer-inner{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:28px;min-height:112px}.footer-brand{color:#fff}.footer-inner>p{margin:0;color:rgba(255,255,255,.62);font-size:14px}.footer-nav{display:flex;gap:24px}.footer-nav a{color:rgba(255,255,255,.72);font-size:14px}.footer-inner small{grid-column:1/-1;padding:18px 0 22px;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.48);font-size:12px}
+      @media(max-width:760px){.faq-section{padding:95px 0 85px}.faq-layout,.contact-card{grid-template-columns:1fr;gap:42px}.contact-section{padding:72px 0 90px}.contact-card{padding:32px 22px;border-radius:26px}.footer-inner{grid-template-columns:1fr;min-height:0;padding:32px 0 0;gap:17px}.footer-nav{justify-content:flex-start;flex-wrap:wrap}.footer-inner small{grid-column:auto}}
+    </style>
+    <style>
+      .site-footer{position:relative;display:block!important;overflow:hidden;padding:0;background:#ffd05a;color:#111416}
+      .footer-inner{position:relative;display:grid!important;width:min(1600px,calc(100% - 96px));grid-template-columns:1.05fr 1.55fr!important;grid-template-rows:auto auto auto;align-items:start;column-gap:80px;min-height:0;padding:64px 0 0}
+      .footer-logo{display:flex;align-items:center;gap:13px;width:max-content;color:#111416;font:800 46px/1 "Manrope",sans-serif;letter-spacing:-2.5px}
+      .footer-logo{grid-column:1;grid-row:1;align-self:start}.footer-links{grid-column:2;grid-row:1;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}.footer-column{display:grid!important;align-content:start;gap:14px}.footer-column h3{margin:0 0 14px;color:#4f431e;font-size:16px;font-weight:500}.footer-column a{width:max-content;color:#111416;font-size:17px;font-weight:600}.footer-bottom{grid-column:1/-1;grid-row:2;display:flex!important;justify-content:space-between;align-items:center;gap:30px;margin-top:76px;padding-bottom:28px;font-size:16px}.footer-bottom p{margin:0}.footer-legal{display:flex;align-items:center;gap:26px}.footer-legal a{color:#111416;font-size:16px}.footer-divider{width:1px;height:38px;background:rgba(17,20,22,.45)}.footer-word{grid-column:1/-1;grid-row:3;position:relative;left:50%;width:120vw;margin:28px 0 -65px;transform:translateX(-50%);color:rgba(255,249,227,.9);font:800 clamp(250px,27vw,520px)/.68 "Manrope",sans-serif;letter-spacing:-.11em;text-align:center;user-select:none}
+      @media(max-width:760px){.footer-inner{width:calc(100% - 40px);grid-template-columns:1fr!important;grid-template-rows:auto auto auto;padding-top:44px;row-gap:0}.footer-logo{grid-column:1;grid-row:1;font-size:38px}.footer-logo-sun{font-size:50px}.footer-links{grid-column:1;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px;margin-top:42px}.footer-column a{font-size:15px}.footer-bottom{grid-column:1;grid-row:3;display:grid!important;gap:24px;margin-top:48px}.footer-legal{flex-wrap:wrap;gap:16px}.footer-word{grid-row:4;margin-top:50px;font-size:46vw}}
+    </style>
+    <style>
+      .final-cta h2 em,.final-cta-actions .button-primary{color:#111416;background-color:#ffc247}
+      .final-cta h2 em{background:transparent;color:#ffc247}
+      .footer-logo-sun{display:block;width:64px;height:64px;fill:none;stroke:#111416;stroke-width:3;stroke-linecap:round;flex:0 0 64px}
+      .footer-links{display:grid!important;visibility:visible!important;opacity:1!important}
+      .footer-column{display:grid!important;visibility:visible!important;opacity:1!important}
+      .footer-legal svg{display:block;width:23px;height:23px;fill:none;stroke:#111416;stroke-width:2}
+      .footer-legal svg .social-fill{fill:#111416;stroke:none}
+    </style>
+    <style>
+      .site-footer .footer-inner{display:grid!important;grid-template-columns:minmax(230px,.9fr) repeat(3,minmax(150px,1fr))!important;grid-template-rows:auto auto auto!important;column-gap:56px!important;width:min(1600px,calc(100% - 96px))!important}
+      .site-footer .footer-logo{grid-column:1!important;grid-row:1!important}
+      .site-footer .footer-links{display:contents!important}
+      .site-footer .footer-column{display:grid!important;grid-row:1!important;align-content:start!important;gap:14px!important}
+      .site-footer .footer-column:nth-child(1){grid-column:2!important}
+      .site-footer .footer-column:nth-child(2){grid-column:3!important}
+      .site-footer .footer-column:nth-child(3){grid-column:4!important}
+      .site-footer .footer-bottom{grid-column:1/-1!important;grid-row:2!important;display:flex!important;visibility:visible!important;justify-content:space-between!important;align-items:center!important;margin-top:76px!important}
+      .site-footer .footer-legal{display:flex!important;visibility:visible!important;align-items:center!important;gap:26px!important}
+      .site-footer .footer-legal svg{display:block!important;width:23px!important;height:23px!important;fill:none;stroke:#111416;stroke-width:2}
+      .site-footer .footer-legal svg .social-fill{fill:#111416;stroke:none}
+      .site-footer .footer-word{grid-column:1/-1!important;grid-row:3!important;width:135vw!important;margin-top:36px!important;font-size:clamp(300px,34vw,680px)!important;letter-spacing:-.035em!important}
+      @media(max-width:760px){.site-footer .footer-inner{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto auto auto auto!important;width:calc(100% - 40px)!important;column-gap:24px!important}.site-footer .footer-logo{grid-column:1/-1!important;grid-row:1!important}.site-footer .footer-column:nth-child(1){grid-column:1!important;grid-row:2!important}.site-footer .footer-column:nth-child(2){grid-column:2!important;grid-row:2!important}.site-footer .footer-column:nth-child(3){grid-column:1/-1!important;grid-row:3!important;margin-top:26px}.site-footer .footer-bottom{grid-row:4!important;display:grid!important;gap:24px!important;margin-top:48px!important}.site-footer .footer-word{grid-row:5!important;width:150vw!important;font-size:48vw!important}}
+    </style>
+    <style>
+      .site-footer .footer-inner{padding-top:62px!important}
+      .site-footer .footer-bottom{margin-top:68px!important;padding-bottom:26px!important}
+      .site-footer .footer-word{margin-top:28px!important;font-size:clamp(280px,33vw,660px)!important}
+      @media(max-width:760px){.site-footer .footer-inner{padding-top:40px!important}.site-footer .footer-bottom{margin-top:42px!important}.site-footer .footer-word{margin-top:40px!important;font-size:46vw!important}}
+    </style>
     <script type="importmap">
       {
         "imports": {
@@ -55,10 +114,12 @@
           aria-label="Navegación principal"
         >
           <a class="nav-link is-active" href="#inicio">Inicio</a>
-          <a class="nav-link" href="#como-funciona">Cómo funciona</a>
+          <a class="nav-link" href="#problema">El problema</a>
           <a class="nav-link" href="#caracteristicas">Características</a>
-          <a class="nav-link" href="#nuestro-reloj">Nuestro reloj</a>
+          <a class="nav-link" href="#app">Solar App</a>
+          <a class="nav-link" href="#nuestro-reloj">Solar Watch</a>
           <a class="nav-link" href="#faq">FAQ</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
         </nav>
 
         <div class="header-actions">
@@ -210,181 +271,82 @@
           </div>
         </div>
       </section>
-      <section class="how-section" id="caracteristicas">
-        <div class="container">
-          <div class="how-heading reveal-on-scroll">
-            <p class="eyebrow"><span></span> Cómo funciona</p>
-            <h2>Tu bienestar, <em>conectado.</em></h2>
+      <section class="feature-carousel-section" id="caracteristicas">
+        <div class="container feature-carousel-shell">
+          <div class="feature-carousel-heading reveal-on-scroll">
+            <p class="eyebrow eyebrow-left"><span></span> Solar App</p>
+            <h2>Descubre la app de <em>Solar.</em></h2>
+            <p>Monitorea tu exposición, recibe alertas inteligentes y cuida tu piel desde un solo lugar.</p>
           </div>
-          <div class="steps-grid">
-            <article class="step-card step-environment reveal-on-scroll">
-              <span class="step-number">01</span>
-              <div class="step-content">
-                <img class="step-icon" src="icon_item1.png" alt="" />
-                <div>
-                  <h3>Conoce tu entorno</h3>
-                  <p>
-                    Consulta el índice UV y las condiciones del clima en tu
-                    ubicación.
-                  </p>
-                </div>
-              </div>
-              <div class="weather-widget">
-                <span
-                  ><small>Índice UV</small><strong>7</strong><b>Alto</b></span
-                ><i></i
-                ><span
-                  ><small>☀️</small><strong>26 °C</strong
-                  ><small>⌖ Surco, Lima</small></span
-                >
-              </div>
-            </article>
-            <article class="step-card step-watch reveal-on-scroll">
-              <span class="step-number">02</span>
-              <div class="step-content">
-                <img class="step-icon" src="icon_item2.png" alt="" />
-                <div>
-                  <h3>Conecta tu reloj</h3>
-                  <p>
-                    Sincroniza tu Solar Watch y accede a datos precisos de tu
-                    exposición.
-                  </p>
-                </div>
-              </div>
-            </article>
-            <article class="step-card step-care reveal-on-scroll">
-              <span class="step-number">03</span>
-              <div class="step-content">
-                <img class="step-icon" src="icon_item3.png" alt="" />
-                <div>
-                  <h3>Cuida de ti</h3>
-                  <p>
-                    Recibe alertas y recomendaciones personalizadas para
-                    proteger tu piel.
-                  </p>
-                </div>
-              </div>
-              <div class="care-notice">
-                <span>♧</span>
-                <div>
-                  <b>Recomendación</b
-                  ><small
-                    >Usa protector solar y evita la exposición entre 12:00 y
-                    15:00.</small
-                  >
-                </div>
-                <time>Ahora</time>
-              </div>
-            </article>
+          <div class="feature-carousel-viewport" data-feature-carousel>
+            <div class="feature-carousel-track">
+              <article class="feature-island is-portrait-cropped is-active">
+                <div class="feature-island-icon">☼</div><h3>Índice UV en tiempo real</h3><p>Conoce el nivel de radiación en tu ubicación, con información clara y precisa.</p><img src="carrusel1.png" alt="Aplicación Solar mostrando el índice UV" />
+              </article>
+              <article class="feature-island is-landscape">
+                <div class="feature-island-icon">♧</div><h3>Alertas personalizadas</h3><p>Recibe notificaciones inteligentes según tu ubicación, horario y nivel de UV.</p><img src="carrusel2.png" alt="Aplicación Solar mostrando una alerta UV" />
+              </article>
+              <article class="feature-island is-portrait-cropped">
+                <div class="feature-island-icon">♡</div><h3>Recomendaciones inteligentes</h3><p>Consejos claros para proteger tu piel en cada momento del día.</p><img src="carrusel4.png" alt="Aplicación Solar mostrando recomendaciones" />
+              </article>
+              <article class="feature-island is-landscape">
+                <div class="feature-island-icon">▥</div><h3>Historial de exposición</h3><p>Analiza tus hábitos y mejora tu protección a lo largo del tiempo.</p><img src="carrusel3.png" alt="Aplicación Solar mostrando el historial de exposición" />
+              </article>
+              <article class="feature-island">
+                <div class="feature-island-icon">☀</div><h3>Pronóstico UV</h3><p>Anticípate a los niveles de radiación de los próximos días.</p><img src="carrusel5.png" alt="Aplicación Solar mostrando el pronóstico UV" />
+              </article>
+              <article class="feature-island">
+                <div class="feature-island-icon">⌖</div><h3>Conoce tu entorno</h3><p>Visualiza las condiciones de tu ubicación de forma simple y precisa.</p><img src="carrusel6.png" alt="Aplicación Solar mostrando la ubicación y el entorno" />
+              </article>
+            </div>
           </div>
         </div>
       </section>
-      <section class="app-section" id="nuestro-reloj">
-        <div class="container app-layout">
-          <div class="app-copy reveal-on-scroll">
-            <p class="eyebrow eyebrow-left"><span></span> Experiencia Solar</p>
-            <h2>Solar App,<br /><em>protección completa.</em></h2>
+      <section class="app-section app-promo-section" id="app">
+        <div class="container app-promo-layout">
+          <div class="app-promo-copy reveal-on-scroll">
+            <div class="app-promo-brand">
+              <span class="app-promo-brand-icon">☼</span>
+              <strong>Solar App</strong>
+            </div>
+            <h2>Protección<br />inteligente<br /><em>bajo el sol</em></h2>
             <p>
-              Solar reúne información, alertas y seguimiento para protegerte
-              mejor.
+              Monitorea tu exposición, recibe alertas y cuida tu bienestar con
+              recomendaciones personalizadas.
             </p>
+            <div class="app-store-actions">
+              <a class="app-store-button app-store-dark" href="#contacto" aria-label="Descargar Solar en App Store">
+                <span class="app-store-mark">●</span><span><small>Descargar en</small><strong>App Store</strong></span>
+              </a>
+              <a class="app-store-button" href="#contacto" aria-label="Descargar Solar en Google Play">
+                <span class="app-store-mark app-play-mark">▶</span><span><small>Disponible en</small><strong>Google Play</strong></span>
+              </a>
+            </div>
           </div>
-          <div class="app-experience reveal-on-scroll" data-active="0">
-            <div class="app-stage" aria-live="polite">
-              <div class="app-orbit" aria-hidden="true"><span></span></div>
-              <img
-                class="app-phone app-phone-alerts"
-                src="Alertas.png"
-                alt="Pantalla de alertas de Solar"
-              />
-              <img
-                class="app-phone app-phone-weather"
-                src="Clima.png"
-                alt="Pantalla del clima de Solar"
-              />
-              <img
-                class="app-phone app-phone-exposure"
-                src="Exposición solar.png"
-                alt="Pantalla de exposición solar de Solar"
-              />
-            </div>
-            <div class="app-feature-area">
-              <div
-                class="app-features"
-                role="tablist"
-                aria-label="Funciones principales de Solar"
-              >
-                <button
-                  class="app-feature is-active"
-                  type="button"
-                  role="tab"
-                  aria-selected="true"
-                  data-app-index="0"
-                >
-                  <span class="feature-step">01</span
-                  ><span class="feature-mini-icon">☼</span
-                  ><span
-                    ><strong>Monitorea el entorno</strong
-                    ><small
-                      >Conoce el índice UV y el clima de tu ubicación en tiempo
-                      real.</small
-                    ></span
-                  >
-                </button>
-                <button
-                  class="app-feature"
-                  type="button"
-                  role="tab"
-                  aria-selected="false"
-                  data-app-index="1"
-                >
-                  <span class="feature-step">02</span
-                  ><span class="feature-mini-icon">♧</span
-                  ><span
-                    ><strong>Recibe alertas</strong
-                    ><small
-                      >Te avisamos cuando el nivel de radiación sea alto.</small
-                    ></span
-                  >
-                </button>
-                <button
-                  class="app-feature"
-                  type="button"
-                  role="tab"
-                  aria-selected="false"
-                  data-app-index="2"
-                >
-                  <span class="feature-step">03</span
-                  ><span class="feature-mini-icon">▥</span
-                  ><span
-                    ><strong>Analiza tu exposición</strong
-                    ><small
-                      >Revisa tu historial y mejora tus hábitos de
-                      protección.</small
-                    ></span
-                  >
-                </button>
-              </div>
-              <div
-                class="app-controls"
-                aria-label="Controles de funcionalidades"
-              >
-                <button
-                  class="app-control app-control-toggle"
-                  type="button"
-                  data-app-toggle
-                  aria-label="Pausar ciclo"
-                  aria-pressed="false"
-                >
-                  ⏸
-                </button>
-              </div>
-            </div>
+
+          <div class="app-promo-visual reveal-on-scroll">
+            <div class="app-promo-glow" aria-hidden="true"></div>
+            <img src="mobiles.png" alt="Aplicación Solar en dos celulares" />
+          </div>
+
+          <div class="app-promo-benefits reveal-on-scroll">
+            <article class="app-promo-card">
+              <span class="app-promo-card-icon">♧</span>
+              <div><h3>Alertas en tiempo real</h3><p>Te avisamos cuando el nivel de radiación sea alto.</p></div>
+            </article>
+            <article class="app-promo-card">
+              <span class="app-promo-card-icon">▥</span>
+              <div><h3>Seguimiento de exposición</h3><p>Revisa tu historial y analiza tus hábitos.</p></div>
+            </article>
+            <article class="app-promo-card">
+              <span class="app-promo-card-icon">◇</span>
+              <div><h3>Recomendaciones personalizadas</h3><p>Cuida tu piel con indicaciones según tu entorno y nivel UV.</p></div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="watch-showcase" aria-labelledby="watch-showcase-title">
+      <section class="watch-showcase" id="nuestro-reloj" aria-labelledby="watch-showcase-title">
         <div class="container">
           <header class="ws-heading reveal-on-scroll">
             <p class="eyebrow"><span></span> Nuestro reloj</p>
@@ -527,75 +489,6 @@
                   </div>
                 </details>
 
-                <details class="sb-option" data-sb-panel="sensors">
-                  <summary>
-                    <span class="sb-option-index">04</span>
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <circle cx="12" cy="12" r="8" />
-                      <circle cx="12" cy="12" r="3" />
-                      <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
-                    </svg>
-                    <span>Sensores UV</span>
-                    <span class="sb-option-caret" aria-hidden="true"></span>
-                  </summary>
-                  <div class="sb-option-body">
-                    <p>
-                      Sensores que monitorean la radiación UV y las condiciones
-                      ambientales en tiempo real.
-                    </p>
-                  </div>
-                </details>
-
-                <details class="sb-option" data-sb-panel="strap">
-                  <summary>
-                    <span class="sb-option-index">05</span>
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M8 3h8v18H8z" />
-                      <path d="M11 7h2M11 11h2M11 15h2" />
-                    </svg>
-                    <span>Correa y confort</span>
-                    <span class="sb-option-caret" aria-hidden="true"></span>
-                  </summary>
-                  <div class="sb-option-body">
-                    <p>
-                      Una correa ligera, flexible y suave, diseñada para usar
-                      todo el día.
-                    </p>
-                  </div>
-                </details>
-
-                <details class="sb-option" data-sb-panel="charging">
-                  <summary>
-                    <span class="sb-option-index">06</span>
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <rect x="4" y="7" width="16" height="10" rx="3" />
-                      <path d="M12 7V4M9 12h2l-1 5 4-6h-2l1-3" />
-                    </svg>
-                    <span>Carga magnética</span>
-                    <span class="sb-option-caret" aria-hidden="true"></span>
-                  </summary>
-                  <div class="sb-option-body">
-                    <p>Sistema de carga magnética rápida y segura.</p>
-                  </div>
-                </details>
-
-                <details class="sb-option" data-sb-panel="water">
-                  <summary>
-                    <span class="sb-option-index">07</span>
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11Z" />
-                      <path d="M9 15a3 3 0 0 0 3 3" />
-                    </svg>
-                    <span>Resistencia IP68</span>
-                    <span class="sb-option-caret" aria-hidden="true"></span>
-                  </summary>
-                  <div class="sb-option-body">
-                    <p>
-                      Resistencia IP68 contra polvo y agua, ideal para tu día a
-                      día.
-                    </p>
-                  </div>
-                </details>
               </div>
             </div>
 
@@ -656,7 +549,6 @@
                   <div class="sb-screen-callout">
                     <p class="eyebrow eyebrow-left"><span></span> Pantalla AMOLED</p>
                     <h2>Visibilidad clara<br /><em>en cada rayo.</em></h2>
-                    <p>Colores vivos y nitidez superior para consultar tu índice UV incluso bajo el sol.</p>
                   </div>
                   <div class="sb-screen-art">
                     <img src="zoomed_sm.png" alt="Pantalla AMOLED de Solar Watch mostrando el índice UV" />
@@ -664,94 +556,128 @@
                 </div>
               </div>
 
-              <div
-                class="sb-panel sb-panel--sensors"
-                id="sb-panel-sensors"
-                data-sb-panel="sensors"
-                hidden
-              >
-                <div class="sb-visual sb-visual--sensors">
-                  <img
-                    src="Plano técnico del smartwatch Solar Band.png"
-                    alt="Vista posterior de Solar Band con sus sensores"
-                    loading="lazy"
-                    data-sb-slot="sensors"
-                  />
-                  <div class="sb-sensor-map" aria-hidden="true">
-                    <span class="sb-sensor-node sb-sensor-node--uv">UV</span>
-                    <span class="sb-sensor-node sb-sensor-node--optical"
-                      >Ópticos</span
-                    >
-                    <span class="sb-sensor-node sb-sensor-node--temp"
-                      >Temp.</span
-                    >
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="sb-panel sb-panel--strap"
-                id="sb-panel-strap"
-                data-sb-panel="strap"
-                hidden
-              >
-                <div class="sb-visual sb-visual--strap">
-                  <img
-                    src="item1.jpeg"
-                    alt="Primer plano de la correa de Solar Band"
-                    loading="lazy"
-                    data-sb-slot="strap"
-                  />
-                  <span class="sb-texture-highlight" aria-hidden="true"></span>
-                </div>
-              </div>
-
-              <div
-                class="sb-panel sb-panel--charging"
-                id="sb-panel-charging"
-                data-sb-panel="charging"
-                hidden
-              >
-                <div class="sb-visual sb-visual--charging">
-                  <img
-                    src="item2.jpeg"
-                    alt="Solar Band sobre su base de carga magnética"
-                    loading="lazy"
-                    data-sb-slot="charging"
-                  />
-                  <div class="sb-charge-base" aria-hidden="true">
-                    <span class="sb-charge-ring"></span>
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="sb-panel sb-panel--water"
-                id="sb-panel-water"
-                data-sb-panel="water"
-                hidden
-              >
-                <div class="sb-visual sb-visual--water">
-                  <img
-                    src="item3.jpeg"
-                    alt="Solar Band entre gotas de agua"
-                    loading="lazy"
-                    data-sb-slot="water"
-                  />
-                  <div class="sb-water-drops" aria-hidden="true">
-                    <i></i><i></i><i></i><i></i><i></i>
-                  </div>
-                  <span class="sb-ip68" aria-hidden="true">IP68</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="anchor-section" id="faq">
-        <div class="container"><h2>Preguntas frecuentes</h2></div>
+      <section class="faq-section" id="faq">
+        <div class="container faq-layout">
+          <div class="section-intro faq-intro reveal-on-scroll">
+            <p class="eyebrow eyebrow-left"><span></span> Preguntas frecuentes</p>
+            <h2>Todo claro,<br /><em>sin vueltas.</em></h2>
+            <p>Resolvemos las dudas más comunes sobre Solar y tu exposición al sol.</p>
+          </div>
+
+          <div class="faq-list reveal-on-scroll">
+            <details class="faq-item" open>
+              <summary>¿Qué mide Solar?<span aria-hidden="true"></span></summary>
+              <p>Solar registra el índice UV, la temperatura y el tiempo de exposición para ayudarte a tomar mejores decisiones.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Necesito usar la aplicación todo el tiempo?<span aria-hidden="true"></span></summary>
+              <p>No. La aplicación sincroniza la información cuando la abres y te muestra un resumen claro de tu día.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Solar funciona en exteriores?<span aria-hidden="true"></span></summary>
+              <p>Sí. Su pantalla está pensada para verse con claridad y sus sensores monitorean las condiciones ambientales en tiempo real.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Puedo recibir recomendaciones personalizadas?<span aria-hidden="true"></span></summary>
+              <p>Claro. Solar utiliza tus datos de exposición para avisarte cuándo conviene buscar sombra o reforzar tu protección.</p>
+            </details>
+          </div>
+        </div>
       </section>
+
+      <section class="contact-section" id="contacto">
+        <div class="container contact-card contact-card-premium reveal-on-scroll">
+          <div class="contact-copy contact-copy-premium">
+            <h2>Hablemos<span class="contact-title-dot">.</span></h2>
+            <h3>Tu bienestar bajo el sol<br />es nuestra prioridad.</h3>
+            <p>Cuéntanos tus dudas, sugerencias o propuestas. Nuestro equipo te responderá lo más pronto posible.</p>
+            <div class="contact-benefits">
+              <span><b>ϟ</b>Respuesta rápida</span>
+              <span><b>♙</b>Asesoría personalizada</span>
+              <span><b>♢</b>Soporte y acompañamiento</span>
+            </div>
+          </div>
+          <div class="contact-form-card">
+            <h3>Cuéntanos sobre tu interés</h3>
+            <p>Completa el formulario y nos pondremos en contacto contigo.</p>
+            <div class="contact-form-rule" aria-hidden="true"></div>
+            <form class="contact-form" id="contact-form">
+              <div class="contact-form-row">
+                <label>Nombre completo *<input type="text" name="name" placeholder="Tu nombre" required /></label>
+                <label>Correo electrónico *<input type="email" name="email" placeholder="tu@correo.com" required /></label>
+              </div>
+              <label>¿En qué podemos ayudarte? *<textarea name="message" rows="5" placeholder="Cuéntanos un poco más..." required></textarea></label>
+              <div class="contact-form-submit-row">
+                <p>La información se mantiene privada y solo se usará para responder tu consulta.</p>
+                <button class="button button-primary" type="submit">Enviar mensaje</button>
+              </div>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" id="descubre-solar">
+        <div class="container final-cta-inner reveal-on-scroll">
+          <h2>Cuida tu piel hoy.<br />Disfruta más <em>mañana.</em></h2>
+          <p>Monitorea la radiación UV, protege tu piel y adopta hábitos saludables con Solar, tu aliado diario bajo el sol.</p>
+          <div class="final-cta-actions">
+            <a class="button button-primary" href="#nuestro-reloj">Descubre Solar</a>
+            <a class="button final-cta-secondary" href="#contacto">Contactar</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <a class="footer-logo" href="#inicio" aria-label="Solar, volver al inicio">
+            <svg class="footer-logo-sun" viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="13" />
+              <path d="M32 3v10M32 51v10M3 32h10M51 32h10M11.5 11.5l7 7m27 27 7 7m0-41-7 7m-27 27-7 7" />
+            </svg><span>Solar</span>
+          </a>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h3>Producto</h3>
+              <a href="#nuestro-reloj">Reloj Solar</a>
+              <a href="#app">Aplicación</a>
+              <a href="#beneficios">Características</a>
+              <a href="#nuestro-reloj">Especificaciones</a>
+            </div>
+            <div class="footer-column">
+              <h3>Soporte</h3>
+              <a href="#contacto">Centro de ayuda</a>
+              <a href="#faq">Preguntas frecuentes</a>
+              <a href="#contacto">Contacto</a>
+              <a href="#contacto">Garantía</a>
+            </div>
+            <div class="footer-column">
+              <h3>Comunidad</h3>
+              <a href="#faq">Blog</a>
+              <a href="#contacto">Novedades</a>
+              <a href="#contacto">Alianzas</a>
+              <a href="#contacto">Programa beta</a>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>© 2026 Solar. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+              <a href="#faq">Privacidad</a><a href="#faq">Términos</a><a href="#faq">Cookies</a>
+              <span class="footer-divider" aria-hidden="true"></span>
+              <a href="#contacto" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" class="social-fill"/></svg></a>
+              <a href="#contacto" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="social-fill" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9L15.2 12l-5.4 3.1Z"/></svg></a>
+              <a href="#contacto" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="social-fill" d="M19.6 7.2a6.5 6.5 0 0 1-4.1-1.5v9.1a6.3 6.3 0 1 1-5.5-6.2v3.4a2.9 2.9 0 1 0 2.2 2.8V2h3.3a6.5 6.5 0 0 0 4.1 3.1v2.1Z"/></svg></a>
+              <a href="#contacto" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="social-fill" d="M5.2 8.5H1.8V22h3.4V8.5ZM3.5 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM22 14.3c0-4.1-2.2-6-5.2-6a4.5 4.5 0 0 0-4 2.2V8.5H9.4V22h3.4v-6.7c0-1.8.3-3.5 2.5-3.5s2.2 2 2.2 3.6V22H21v-7.7Z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer-word" aria-hidden="true">Solar</div>
+        </div>
+      </footer>
     </main>
   </body>
 </html>
