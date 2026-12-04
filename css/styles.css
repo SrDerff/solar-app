@@ -13,6 +13,7 @@ a { color:inherit; text-decoration:none; }
 .brand-sun i::before,.brand-sun i::after { width:8px; height:3px; top:12px; }.brand-sun i::before { left:-3px; }.brand-sun i::after { right:-3px; }
 .brand-sun { background:radial-gradient(circle,var(--yellow) 0 9px,transparent 10px); }
 .main-nav { display:flex; align-self:stretch; align-items:center; gap:42px; margin-inline:auto; }
+.main-nav .nav-cta { display:none; }
 .nav-link { position:relative; display:flex; align-items:center; height:100%; color:#3e4247; font-size:17px; white-space:nowrap; }
 .nav-link::after { content:""; position:absolute; height:4px; left:-10px; right:-10px; bottom:14px; background:var(--yellow); transform:scaleX(0); transition:transform .2s; }
 .nav-link:hover::after,.nav-link.is-active::after { transform:scaleX(1); }
@@ -1128,3 +1129,102 @@ html,body { max-width:100%; overflow-x:hidden; }
 .site-header.is-floating{position:fixed!important;left:50%;transform:translateX(-50%);margin-inline:0;}
 @media (min-width:761px){.site-header .main-nav{display:flex!important;visibility:visible!important}.site-header .header-actions{display:flex!important;visibility:visible!important}}
 @media (max-width:760px){.site-header .menu-toggle{display:flex!important;visibility:visible!important}.site-header .main-nav:not(.is-open){display:none!important}.site-header .main-nav.is-open{display:flex!important;visibility:visible!important}}
+/* === RESPONSIVE FIX: LANDING === */
+@media (max-width: 1360px) {
+  .hero-art {
+    width: 100%;
+    margin-inline: 0;
+  }
+  .app-layout,
+  .app-copy,
+  .app-stage,
+  .app-features,
+  .app-feature-area {
+    left: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .app-promo-benefits {
+    transform: none !important;
+  }
+}
+
+/* Menú móvil de la landing: compacto, visible y accesible durante el scroll. */
+@media (max-width: 760px) {
+  .site-header.is-floating {
+    overflow: visible;
+  }
+
+  .site-header.is-floating .main-nav {
+    top: 62px;
+  }
+
+  .main-nav {
+    left: 12px;
+    right: 12px;
+    padding: 6px;
+    border-radius: 12px;
+    gap: 2px;
+  }
+
+  .nav-link {
+    height: 34px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .main-nav .nav-cta {
+    display:flex;
+    justify-content: center;
+    margin-top: 4px;
+    border-radius: 999px;
+    color: var(--ink);
+    font-weight: 700;
+    background: var(--yellow);
+  }
+}
+
+@media (max-width: 1180px) {
+  .site-header.is-floating {
+    width: min(1280px, calc(100% - 32px));
+  }
+  .header-inner {
+    gap: 18px;
+  }
+  .main-nav {
+    gap: 18px;
+  }
+  .header-actions {
+    gap: 14px;
+  }
+  .contact-card.contact-card-premium {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .contact-watch-art {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(420px, 90vw);
+    height: 300px;
+    margin: -40px auto -80px;
+  }
+  .contact-form-card {
+    grid-column: 1;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-nav {
+    gap: 14px;
+  }
+  .nav-link {
+    font-size: 14px;
+  }
+  .button-small {
+    min-width: auto;
+    padding: 11px 18px;
+    font-size: 14px;
+  }
+}

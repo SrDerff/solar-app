@@ -37,3 +37,163 @@ html,body { max-width:100%; overflow-x:hidden; }
   .wearable-metrics{grid-template-columns:1fr!important;gap:12px}
   .wearable-metrics .metric-card{min-width:0}
 }
+/* === RESPONSIVE FIX: DASHBOARD === */
+@media (max-width: 1180px) {
+  .overview-grid,
+  .dashboard-lower-grid,
+  .history-layout,
+  .health-grid,
+  .settings-grid,
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+  .metrics-column {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-sidebar {
+    transform: translateX(-105%);
+    width: min(290px, 86vw);
+    transition: transform .35s ease;
+    box-shadow: 20px 0 50px rgba(91, 65, 32, .2);
+  }
+  .dashboard-sidebar.is-open {
+    transform: none;
+  }
+  .dashboard-main {
+    width: 100%;
+    margin-left: 0;
+    padding: 24px 18px 48px;
+  }
+  .mobile-menu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(90, 76, 56, .14);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .7);
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 520px) {
+  .metrics-column {
+    grid-template-columns: 1fr;
+  }
+  .action-buttons,
+  .session-actions {
+    width: 100%;
+  }
+  .action-buttons button,
+  .session-actions button,
+  .primary-button {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+  .card-top,
+  .welcome-row,
+  .view-heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .modal-card {
+    width: 100%;
+    padding: 24px 20px;
+    border-radius: 24px;
+  }
+}
+
+/* === FIX TEXTO CORTADO EN MONITOREO TÉRMICO === */
+.monitor-result {
+  min-width: 0;
+}
+
+.monitor-result-value {
+  font-size: clamp(32px, 4.2vw, 60px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.06em !important;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+@media (max-width: 760px) {
+  .monitor-result-value {
+    margin: 36px 0 12px !important;
+    font-size: clamp(28px, 9vw, 44px) !important;
+  }
+}
+
+/* === ETIQUETAS EN GRÁFICO DE DETALLE DE SESIÓN === */
+.session-timeline-box {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(105, 85, 52, .12);
+}
+
+.session-timeline-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.session-timeline-head strong {
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.session-timeline-head small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.session-timeline {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: auto;
+  min-height: 120px;
+  margin-top: 0;
+  padding: 6px 0 4px;
+  overflow-x: auto;
+}
+
+.session-bar-col {
+  flex: 1 0 42px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.session-bar-uv {
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.session-bar-col i {
+  display: block;
+  flex: none !important;
+  width: 100%;
+  min-width: 20px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(#ffc247, #ffe49a);
+}
+
+.session-bar-col i.is-high {
+  background: linear-gradient(#e87855, #ffb99b);
+}
+
+.session-bar-col small {
+  color: var(--muted);
+  font-size: 10px;
+  white-space: nowrap;
+}
